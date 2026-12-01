@@ -1,6 +1,6 @@
 # ¡Hola! Soy Melisa Arce 👋
 
-### Data Engineer | AWS | Data Analytics | AI
+### Data Engineer | AWS | AI
 
 Soy Ingeniera de Datos, orientada al diseño, desarrollo y análisis de soluciones tecnológicas basadas en datos y arquitecturas cloud.
 
